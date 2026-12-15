@@ -604,15 +604,3 @@ footer p {
     filter: drop-shadow(0 15px 25px rgba(24, 61, 50, 0.12));
 }
 
-.intro {
-    width: 90%;
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-}
-
-.about {
-    border-right: none;
-    border-bottom: 1px solid #C9D6C7;
-    padding: 0 0 25px;
-}
